@@ -1774,7 +1774,19 @@ Off to crack station to see what it is. I think one year I should do it all in p
 
 `oatmeal12`
 
-We have a valid login. bruce:oatmeal12.
+We have a valid login. 
+
+`bruce:oatmeal12`
+
+We could also get harolds password.
+
+```
+[+] Found char 13: 9
+string: 07f456ae6a94cB68d740df548847f459
+```
+
+<img width="2180" height="1184" alt="image" src="https://github.com/user-attachments/assets/42ec8cb6-94c6-4831-9672-258b7cd6ee76" />
+
 
 ### Login and RCE
 
