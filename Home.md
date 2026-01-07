@@ -327,6 +327,7 @@ Do not be like me and forget the last ; and spend 20 minutes on it.
 
 #### End
 
+Don't fear regex.
 
 ![fear of regex](https://github.com/user-attachments/assets/bf53e92c-1a71-48de-89ce-416b3c2127cf)
 
